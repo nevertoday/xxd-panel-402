@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 402"
+  short_description: "反白测绘图：把照片主体绘成黑底白色点线构成的测绘图版"
+  default_prompt: "Use $xxd-panel-402 to turn my photo into White-Line Survey Plate artwork."

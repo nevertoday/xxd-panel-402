@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 402｜White-Line Survey Plate: keeps the photograph in the upper half and turns the lower half into a monochrome survey plate on pure black, rebuilding the subject as a bold mass of fine reversed-out lines, stippling and parallel hatching, with contour lines, a latitude-longitude grid and cross-section curves behind it. A double-rule inner frame and ruler ticks hold the layout; the subject sits on the central axis with its weight slightly low, while a vertical title, small English line, archive index, coordinate description and short data table balance opposite corners. The image and lettering fill most of the lower panel in a cold, solemn, quiet cartographic editorial style. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-402 or asks for a white-on-black survey drawing, stippled cartographic plate or measured editorial poster from a photo.",
+  "short_description": "反白测绘图：把照片主体绘成黑底白色点线构成的测绘图版",
+  "zh-CN": {
+    "name": "反白测绘图",
+    "tagline": "把照片主体绘成黑底白色点线构成的测绘图版。",
+    "look": "上半保留原照片的真实摄影风貌，下半以纯黑为底，把照片主体概括成大形。主体由反白细线、密集点描和平行排线逐层显现，背景转成等高线、经纬网格和剖面曲线，整体只有黑白两色，低调、去饱和且反差强。双线框中框和刻度尺围住画面，主体落在中轴偏下，竖排大标题、小号英文、档案编号、坐标描述和短数据表分布在下半部的对角位置，四周留窄边。",
+    "traits": [
+      "黑底反白刻线",
+      "密集点描与平行排线",
+      "等高线和经纬网格",
+      "双线框与刻度标尺",
+      "档案图签式文字"
+    ],
+    "good": [
+      "轮廓明确的单个主体：一只狗、一株盆景、一杯咖啡",
+      "形态有层次的自然对象：山脊、花朵、树木",
+      "结构清楚的小型建筑、器物或街景"
+    ],
+    "poor": [
+      "主体很多且互相遮挡的拥挤场面",
+      "依赖鲜艳色彩或柔和渐变表达的照片",
+      "需要完整保留照片色彩与原有文字的需求"
+    ]
+  },
+  "en": {
+    "name": "White-Line Survey Plate",
+    "tagline": "Turns the subject of a photograph into a measured white-line survey plate on black.",
+    "look": "The upper half keeps the photograph's true photographic look, while the lower half uses a pure black ground and reduces the subject to a bold mass. Reversed-out fine lines, dense stippling and parallel hatching bring it out in layers; contour lines, a latitude-longitude grid and cross-section curves map the background, all in black and white with a low-key, desaturated, high-contrast effect. A double-rule frame within a frame and graduated ruler ticks contain the plate. The subject sits on the central axis, weighted slightly low, while a vertical title, small English line, archive index, coordinate description and short data table balance opposite corners within narrow margins.",
+    "traits": [
+      "White lines on black",
+      "Dense stippling and hatching",
+      "Contour lines and grid",
+      "Double frame and ruler ticks",
+      "Archival map lettering"
+    ],
+    "good": [
+      "A single clear subject: a dog, bonsai tree or cup of coffee",
+      "Layered natural forms: a mountain ridge, flower or tree",
+      "Small buildings, objects or streets with legible structure"
+    ],
+    "poor": [
+      "Crowded scenes with many overlapping subjects",
+      "Photos that rely on vivid colour or soft gradients",
+      "Requests to preserve full colour and existing text from the photo"
+    ]
+  },
+  "ja": {
+    "name": "白線の測量図",
+    "tagline": "写真の主体を、黒地に白線で描く測量図へと置き換えます。",
+    "look": "上半分には写真本来の写真的な印象を残し、下半分は純黒の地に主体を大きな形としてまとめます。白抜きの細線、密な点描、平行ハッチングで主体を段階的に浮かび上がらせ、背景には等高線、緯度経度の格子、断面曲線を配します。色は黒と白のみで、控えめで彩度を抑えた強いコントラストです。二重の枠と目盛りが図版を囲み、主体は中央軸のやや下に置かれます。縦組みの大きな題、小さな英語の一行、資料番号、座標の説明、短いデータ表が下半分の対角に配置され、四辺には細い余白が残ります。",
+    "traits": [
+      "黒地の白抜き線",
+      "点描と平行ハッチング",
+      "等高線と経緯格子",
+      "二重枠と目盛り",
+      "地図図版の文字組み"
+    ],
+    "good": [
+      "輪郭が明確な一つの主体：犬、盆栽、コーヒーカップ",
+      "層や形に奥行きのある自然物：山並み、花、木",
+      "構造の分かりやすい小さな建物、器物、街並み"
+    ],
+    "poor": [
+      "多くの主体が重なり合う混雑した場面",
+      "鮮やかな色や柔らかなグラデーションが重要な写真",
+      "写真の色や既存の文字をそのまま残したい場合"
+    ]
+  },
+  "ko": {
+    "name": "백선 측량도",
+    "tagline": "사진 속 주체를 검은 바탕의 흰 선 측량도로 바꿉니다.",
+    "look": "위쪽 절반은 사진의 실제 촬영 느낌을 유지하고, 아래쪽 절반은 순수한 검은 바탕 위에 주체를 큰 형태로 요약합니다. 반전된 가는 흰 선과 촘촘한 점묘, 평행 해칭이 주체를 층층이 드러내며, 배경은 등고선과 위경도 격자, 단면 곡선으로 바뀝니다. 검정과 흰색만 사용해 차분하고 채도가 낮으며 대비가 강합니다. 이중 테두리와 눈금자가 도판을 감싸고, 주체는 중앙축의 조금 아래에 놓입니다. 세로로 쓴 큰 제목과 작은 영어 한 줄, 기록 번호, 좌표 설명, 짧은 데이터 표가 아래쪽의 서로 마주 보는 위치에 배치되며 가장자리에 좁은 여백이 남습니다.",
+    "traits": [
+      "검은 바탕의 흰 선",
+      "촘촘한 점묘와 평행 해칭",
+      "등고선과 위경도 격자",
+      "이중 테두리와 눈금자",
+      "지도 도판식 글자"
+    ],
+    "good": [
+      "윤곽이 분명한 단일 주체: 개, 분재, 커피잔",
+      "층과 형태가 살아 있는 자연물: 산등성이, 꽃, 나무",
+      "구조가 잘 보이는 작은 건물, 사물, 거리 풍경"
+    ],
+    "poor": [
+      "주체가 많고 서로 겹치는 복잡한 장면",
+      "선명한 색이나 부드러운 그라데이션이 중요한 사진",
+      "사진의 색과 기존 글자를 그대로 보존해야 하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "لوحة مسح بخطوط بيضاء",
+    "tagline": "يحوّل العنصر في الصورة إلى لوحة مسح بخطوط بيضاء على خلفية سوداء.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي للصورة، بينما يختزل النصف السفلي العنصر إلى كتلة واضحة فوق أرضية سوداء صافية. وتُظهره الخطوط البيضاء الدقيقة المنقوشة والنقاط الكثيفة والتهشير المتوازي طبقةً بعد طبقة، فيما تتحول الخلفية إلى خطوط كنتورية وشبكة لخطوط الطول والعرض ومنحنيات للمقاطع. يقتصر اللون على الأسود والأبيض، بتشبع منخفض وتباين قوي ونبرة هادئة. يحيط باللوحة إطار مزدوج وعلامات مسطرة، ويتمركز العنصر مع انخفاض طفيف عن الوسط. ويتوازن العنوان العمودي الكبير والسطر الإنجليزي الصغير ورقم الأرشيف ووصف الإحداثيات وجدول البيانات الموجز في زوايا متقابلة، ضمن هوامش ضيقة.",
+    "traits": [
+      "خطوط بيضاء على الأسود",
+      "تنقيط كثيف وتهشير متوازٍ",
+      "خطوط كنتورية وشبكة إحداثيات",
+      "إطار مزدوج وعلامات مسطرة",
+      "كتابة على هيئة لوحة خرائط"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط: كلب أو شجرة بونساي أو فنجان قهوة",
+      "أشكال طبيعية متعددة الطبقات: حافة جبل أو زهرة أو شجرة",
+      "مبانٍ صغيرة أو أشياء أو شوارع ذات بنية واضحة"
+    ],
+    "poor": [
+      "مشاهد مزدحمة بعناصر كثيرة متداخلة",
+      "صور تعتمد على ألوان زاهية أو تدرجات ناعمة",
+      "الحاجة إلى إبقاء ألوان الصورة وكتابتها الأصلية كما هي"
+    ]
+  }
+}
